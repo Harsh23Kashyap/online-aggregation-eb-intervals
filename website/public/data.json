@@ -1,0 +1,370 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "On the low-variance table, the two-sided empirical Bernstein interval reached half-width 0.05 for group S with a median of 4.470 times fewer tuples than equation (1), across 1,825 orderings (bootstrap 95% interval 4.468 to 4.473).",
+   "label": "actual local execution",
+   "display_values": [
+    "0.05",
+    "4.470",
+    "1,825",
+    "95%",
+    "4.468",
+    "4.473"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The ratio ranged from 4.294 to 4.640, and the empirical Bernstein interval reached 0.05 in 1,825 of 1,825 orderings.",
+   "label": "actual local execution",
+   "display_values": [
+    "4.294",
+    "4.640",
+    "1,825"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Empirical Bernstein coverage of the true group mean was 1,825 of 1,825 at n = 100, 500, 1,000 and 5,000 and at the stopping point (Wilson 95% interval 0.998 to 1.0).",
+   "label": "actual local execution",
+   "display_values": [
+    "1,825",
+    "100",
+    "500",
+    "1,000",
+    "5,000",
+    "95%",
+    "0.998",
+    "1.0"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Equation (1), the control, needs 11,805 tuples for half-width 0.05 whatever the data, and covered the mean in 1,825 of 1,825 orderings at all 4 values of n.",
+   "label": "actual local execution",
+   "display_values": [
+    "(1)",
+    "11,805",
+    "0.05",
+    "1,825",
+    "4"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "On the maximum-variance table (group S standard deviation 1.889), the median ratio was 0.837 (bootstrap 95% interval 0.8369 to 0.8371), so the saving comes from low variance.",
+   "label": "actual local execution",
+   "display_values": [
+    "1.889",
+    "0.837",
+    "95%",
+    "0.8369",
+    "0.8371"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The protocol's target was a median ratio of at least 2.0 with the mechanism check at or below 1.0; H1 is supported.",
+   "label": "locally frozen",
+   "display_values": [
+    "2.0",
+    "1.0",
+    "1"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Group S has 15,619 of 1,547,606 rows in the synthetic table, with standard deviation 0.599 on the low-variance table; bounds a = 0 and b = 4, p = 0.95.",
+   "label": "actual local execution",
+   "display_values": [
+    "15,619",
+    "1,547,606",
+    "0.599",
+    "0",
+    "4",
+    "0.95"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "The reimplementation of equation (1) matched the ordering in the paper's Figures 6 and 7 in 280 of 280 comparisons at 7 checkpoints over 20 development orderings, and 560 of 560 intervals contained the true mean.",
+   "label": "actual local execution",
+   "display_values": [
+    "(1)",
+    "6",
+    "7",
+    "280",
+    "20",
+    "560"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "Equation (3) covered the group S mean in 94.6%, 95.5%, 95.9% and 97.9% of 1,825 orderings at n = 100, 500, 1,000 and 5,000; at n = 100 its Wilson interval is 0.935 to 0.956.",
+   "label": "actual local execution",
+   "display_values": [
+    "(3)",
+    "94.6%",
+    "95.5%",
+    "95.9%",
+    "97.9%",
+    "1,825",
+    "100",
+    "500",
+    "1,000",
+    "5,000",
+    "0.935",
+    "0.956"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "On the maximum-variance table the empirical Bernstein interval missed the true mean in 1 of 1,825 orderings at n = 1,000 and 5,000 (coverage 0.9995).",
+   "label": "actual local execution",
+   "display_values": [
+    "1",
+    "1,825",
+    "1,000",
+    "5,000",
+    "0.9995"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "A separately implemented validator passed 81 of 81 checks and rejected 8 of 8 planted corruptions.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "81",
+    "8"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "A clean rerun from the sealed files compared 97 fields at tolerance 1e-9 and found 0 differences.",
+   "label": "clean rerun",
+   "display_values": [
+    "97",
+    "1e-9",
+    "0"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "Not done: a literature search for variance-adaptive intervals in online aggregation, width-targeted stride weights, and a rerun of the unit tests.",
+   "label": "unrun",
+   "display_values": []
+  }
+ ],
+ "results_sha256": "d36e8c17c4e84732dce869deaf5c38210b4130f13414817e1ab4662fae9eb803",
+ "chart": {
+  "lowvar_median": 4.469897765997728,
+  "lowvar_min": 4.294288832302655,
+  "lowvar_max": 4.640330188679245,
+  "maxvar_median": 0.8369965967101531
+ },
+ "cases": [
+  {
+   "id": "lowvar-eb",
+   "table": "Low-variance table",
+   "method": "Empirical Bernstein interval (our extension)",
+   "setting": "Group S, 15,619 of 1,547,606 rows, standard deviation 0.599, bounds 0 to 4",
+   "setting_claim": "C7",
+   "facts": [
+    {
+     "label": "Median times fewer tuples than equation (1)",
+     "claim": "C1",
+     "value": "4.470",
+     "source": [
+      "results/primary/results.json#/lowvar/ratio_median"
+     ]
+    },
+    {
+     "label": "Bootstrap 95% interval of that median",
+     "claim": "C1",
+     "value": "4.468 to 4.473",
+     "source": [
+      "results/primary/results.json#/lowvar/ratio_median_ci95/0",
+      "results/primary/results.json#/lowvar/ratio_median_ci95/1"
+     ]
+    },
+    {
+     "label": "Range over orderings",
+     "claim": "C2",
+     "value": "4.294 to 4.640",
+     "source": [
+      "results/primary/results.json#/lowvar/ratio_min",
+      "results/primary/results.json#/lowvar/ratio_max"
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "n": "100",
+     "value": "1,825 of 1,825",
+     "claim": "C3",
+     "source": "results/primary/results.json#/lowvar/coverage/100/eb/rate"
+    },
+    {
+     "n": "500",
+     "value": "1,825 of 1,825",
+     "claim": "C3",
+     "source": "results/primary/results.json#/lowvar/coverage/500/eb/rate"
+    },
+    {
+     "n": "1,000",
+     "value": "1,825 of 1,825",
+     "claim": "C3",
+     "source": "results/primary/results.json#/lowvar/coverage/1000/eb/rate"
+    },
+    {
+     "n": "5,000",
+     "value": "1,825 of 1,825",
+     "claim": "C3",
+     "source": "results/primary/results.json#/lowvar/coverage/5000/eb/rate"
+    }
+   ]
+  },
+  {
+   "id": "lowvar-eq1",
+   "table": "Low-variance table",
+   "method": "Equation (1), the paper's conservative interval (control)",
+   "setting": "Group S, 15,619 of 1,547,606 rows, standard deviation 0.599, bounds 0 to 4",
+   "setting_claim": "C7",
+   "facts": [
+    {
+     "label": "Tuples needed for half-width 0.05",
+     "claim": "C4",
+     "value": "11,805",
+     "source": [
+      "results/primary/results.json#/hoeffding_n_needed"
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "n": "100",
+     "value": "1,825 of 1,825",
+     "claim": "C4",
+     "source": "results/primary/results.json#/lowvar/coverage/100/hoeffding/rate"
+    },
+    {
+     "n": "500",
+     "value": "1,825 of 1,825",
+     "claim": "C4",
+     "source": "results/primary/results.json#/lowvar/coverage/500/hoeffding/rate"
+    },
+    {
+     "n": "1,000",
+     "value": "1,825 of 1,825",
+     "claim": "C4",
+     "source": "results/primary/results.json#/lowvar/coverage/1000/hoeffding/rate"
+    },
+    {
+     "n": "5,000",
+     "value": "1,825 of 1,825",
+     "claim": "C4",
+     "source": "results/primary/results.json#/lowvar/coverage/5000/hoeffding/rate"
+    }
+   ]
+  },
+  {
+   "id": "lowvar-eq3",
+   "table": "Low-variance table",
+   "method": "Equation (3), the paper's large-sample interval",
+   "setting": "Group S, 15,619 of 1,547,606 rows, standard deviation 0.599, bounds 0 to 4",
+   "setting_claim": "C7",
+   "facts": [
+    {
+     "label": "Wilson 95% interval of coverage at n = 100",
+     "claim": "C9",
+     "value": "0.935 to 0.956",
+     "source": [
+      "results/primary/results.json#/lowvar/coverage/100/clt/wilson95/0",
+      "results/primary/results.json#/lowvar/coverage/100/clt/wilson95/1"
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "n": "100",
+     "value": "94.6%",
+     "claim": "C9",
+     "source": "results/primary/results.json#/lowvar/coverage/100/clt/rate"
+    },
+    {
+     "n": "500",
+     "value": "95.5%",
+     "claim": "C9",
+     "source": "results/primary/results.json#/lowvar/coverage/500/clt/rate"
+    },
+    {
+     "n": "1,000",
+     "value": "95.9%",
+     "claim": "C9",
+     "source": "results/primary/results.json#/lowvar/coverage/1000/clt/rate"
+    },
+    {
+     "n": "5,000",
+     "value": "97.9%",
+     "claim": "C9",
+     "source": "results/primary/results.json#/lowvar/coverage/5000/clt/rate"
+    }
+   ]
+  },
+  {
+   "id": "maxvar-eb",
+   "table": "Maximum-variance table",
+   "method": "Empirical Bernstein interval (mechanism check)",
+   "setting": "Group S with every grade at one of the two bounds, standard deviation 1.889",
+   "setting_claim": "C5",
+   "facts": [
+    {
+     "label": "Median times fewer tuples than equation (1)",
+     "claim": "C5",
+     "value": "0.837",
+     "source": [
+      "results/primary/results.json#/maxvar/ratio_median"
+     ]
+    },
+    {
+     "label": "Bootstrap 95% interval of that median",
+     "claim": "C5",
+     "value": "0.8369 to 0.8371",
+     "source": [
+      "results/primary/results.json#/maxvar/ratio_median_ci95/0",
+      "results/primary/results.json#/maxvar/ratio_median_ci95/1"
+     ]
+    }
+   ],
+   "coverage": [
+    {
+     "n": "100",
+     "value": null,
+     "claim": null,
+     "source": null
+    },
+    {
+     "n": "500",
+     "value": null,
+     "claim": null,
+     "source": null
+    },
+    {
+     "n": "1,000",
+     "value": "1 of 1,825 missed (coverage 0.9995)",
+     "claim": "C10",
+     "source": "results/primary/results.json#/maxvar/coverage/1000/eb/rate"
+    },
+    {
+     "n": "5,000",
+     "value": "1 of 1,825 missed (coverage 0.9995)",
+     "claim": "C10",
+     "source": "results/primary/results.json#/maxvar/coverage/5000/eb/rate"
+    }
+   ]
+  }
+ ],
+ "data_sha256": "fb52d35a71b350a966ca452d88d47fa5021eb824957bbb0b47df5e7cb220a82d"
+}

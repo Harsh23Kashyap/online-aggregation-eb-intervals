@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/online-aggregation-case-note.json"
+exit 0
+case note PASS
+

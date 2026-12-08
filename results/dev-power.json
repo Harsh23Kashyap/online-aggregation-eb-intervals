@@ -1,0 +1,47 @@
+{
+ "evidence": "actual local execution",
+ "slice": "development",
+ "scan_seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "hoeffding_n_needed": 11805,
+ "lowvar": {
+  "sd_S": 0.5989932820139505,
+  "ratio_median": 4.449679607990953,
+  "ratio_sd": 0.05618379590202679,
+  "ratio_min": 4.377085650723026,
+  "ratio_max": 4.591598599766628,
+  "coverage_eb": 1.0,
+  "coverage_clt": 0.925,
+  "coverage_cells": 80
+ },
+ "maxvar": {
+  "sd_S": 1.8894457677686516,
+  "ratio_median": 0.8364628524818143,
+  "ratio_sd": 0.001136022653849073,
+  "ratio_min": 0.8353973533366358,
+  "ratio_max": 0.8397951198691044,
+  "coverage_eb": 1.0,
+  "coverage_clt": 0.9875,
+  "coverage_cells": 80
+ }
+}

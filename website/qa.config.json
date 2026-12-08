@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["online-aggregation-bench"],
+  "steps": [
+    {"name": "select the maximum-variance case", "actions": [{"click": "[data-case=maxvar-eb]"}], "expect": [{"text": ["#evidence", "Maximum-variance table"]}, {"text": ["#evidence", "0.837"]}]},
+    {"name": "compare with equation (1)", "actions": [{"select": ["#compare", "lowvar-eq1"]}], "expect": [{"text": ["#compare-out", "11,805"]}]},
+    {"name": "open methods and limits", "actions": [{"click": "details summary"}], "expect": [{"visible": "details[open] p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "colorSchemes": ["dark"],
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

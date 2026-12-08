@@ -1,0 +1,68 @@
+{
+ "paper": {
+  "title": "Online Aggregation",
+  "version": "SIGMOD 1997 author PDF; DOI 10.1145/253260.253291",
+  "url": "https://dsf.berkeley.edu/papers/sigmod97-online.pdf",
+  "pdf_sha256": "517f712b94fa262488ed945e502530c472c8746d965cf806060b4aaa58dd725a"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction (1.1, 1.2)",
+  "3.2.3 Index Striding",
+  "3.2.5 Optimization",
+  "3.2.6 Aggregate Functions",
+  "3.2.7 API",
+  "4 Running Confidence Intervals (equations 1 to 3)",
+  "5 Performance Issues",
+  "6 Conclusion and Future Work"
+ ],
+ "pages_total": 12,
+ "pages_read": 6,
+ "pages_skimmed": 6,
+ "pages_read_list": [
+  1,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "pages_skimmed_list": [
+  2,
+  3,
+  4,
+  10,
+  11,
+  12
+ ],
+ "figures_total": 7,
+ "figures_inspected": [
+  "Figure 5 (page 8, as image)",
+  "Figure 6 (page 9, as image)",
+  "Figure 7 (page 9, as image)"
+ ],
+ "tables_total": 2,
+ "tables_inspected": [],
+ "code": {
+  "repo": "none released",
+  "commit": "",
+  "license": "",
+  "files_read": []
+ },
+ "excluded": [
+  {
+   "path": "Appendix Tables 1 and 2",
+   "reason": "join and multi-table interval formulas; the reproduced result is single-table AVG"
+  },
+  {
+   "path": "Sections 2, 3.1, 3.2.1, 3.2.2, 3.2.4",
+   "reason": "usability goals and join choices, skimmed; no reproduced number depends on them"
+  }
+ ],
+ "open_questions": [
+  "The paper does not state the grade value range a and b used for the conservative interval; the synthetic data must pick one and record it",
+  "Figures 6 and 7 plot against seconds; the per-tuple cost of index striding versus sequential scan is not reported, so the tuples-retrieved axis is our substitution",
+  "The round-robin weights in the index stride are not given for Figures 6 and 7; equal weights across the 16 groups are assumed"
+ ]
+}
