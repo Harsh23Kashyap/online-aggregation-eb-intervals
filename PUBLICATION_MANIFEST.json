@@ -97,5 +97,5 @@
   "website/tools/README.md": "8abd9ee60b1bee6ef39bc7001c34348c812b35510b2e1cea636ce9ece8cc3feb",
   "website/tools/check_export.py": "c120aa71f3e5601de1860091206130ef6c4764976c27abe5a4ddc53a5cf61679",
   "website/tsconfig.json": "24d472718df07f65d8cbebe7ea2462276ec309992bf73570b922a7dbab8576d9",
-  "website/vite.config.ts": "407b68b9750ce3756c8faa6354f09863f1df544f55a2cf5a1815e2e16163bbbb"
+  "website/vite.config.ts": "1b9b45f1d4f34b01959aae1a3e6251ccc27cda4a31690a8ec45362c7630859c9"
 }
